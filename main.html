@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LedgerFlow Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="main-page">
+
+<div class="main-shell">
+
+    <div class="navbar">
+        <div class="brand-area">
+            <img src="images/logo1.png" class="nav-logo" alt="LedgerFlow Logo">
+            <div>
+                <h2>LedgerFlow</h2>
+                <p>Finance Workspace</p>
+            </div>
+        </div>
+
+        <div class="nav-buttons">
+            <button onclick="showSection('dashboard')">Dashboard</button>
+            <button onclick="showSection('invoices')">Invoices</button>
+            <button onclick="showSection('clients')">Clients</button>
+            <button onclick="showSection('pay')">Pay</button>
+        </div>
+    </div>
+
+    <section class="hero-section">
+        <div class="hero-text-area">
+            <p class="hero-tag">BUILT FOR MODERN BILLING WORKFLOWS</p>
+            <h1>Manage cash flow with clarity, speed, and secure automation.</h1>
+            <p class="hero-desc">
+                Create invoices, organize clients, schedule due dates, and generate payment links or PDFs
+                from one streamlined finance dashboard.
+            </p>
+
+            <div class="hero-actions">
+                <button class="main-btn" onclick="showSection('invoices')">Create Invoice</button>
+                <button class="secondary-btn" onclick="showSection('pay')">Generate Link</button>
+            </div>
+        </div>
+
+        <div class="hero-stats-card">
+            <h3>Finance Snapshot</h3>
+            <div class="mini-stat-row">
+                <span>Total Invoices</span>
+                <strong>24</strong>
+            </div>
+            <div class="mini-stat-row">
+                <span>Clients Added</span>
+                <strong>12</strong>
+            </div>
+            <div class="mini-stat-row">
+                <span>Payments Collected</span>
+                <strong>$4,520</strong>
+            </div>
+            <div class="mini-stat-row">
+                <span>Pending Due</span>
+                <strong>$1,180</strong>
+            </div>
+        </div>
+    </section>
+
+    <div id="dashboard" class="section active-section">
+        <h2 class="section-title">Dashboard Overview</h2>
+
+        <div class="dashboard-cards">
+            <div class="dash-card">
+                <img src="images/invoice.png" alt="Invoices">
+                <h3>Invoices</h3>
+                <p class="dash-number">24</p>
+                <span>Open billing records</span>
+            </div>
+
+            <div class="dash-card">
+                <img src="images/client.png" alt="Clients">
+                <h3>Clients</h3>
+                <p class="dash-number">12</p>
+                <span>Active business clients</span>
+            </div>
+
+            <div class="dash-card">
+                <img src="images/pay.png" alt="Payments">
+                <h3>Payments</h3>
+                <p class="dash-number">$4,520</p>
+                <span>Total received this month</span>
+            </div>
+
+            <div class="dash-card">
+                <img src="images/dashboard.png" alt="Dashboard">
+                <h3>Dashboard</h3>
+                <p class="dash-number">98%</p>
+                <span>On-time invoice tracking</span>
+            </div>
+        </div>
+
+        <div class="two-column-grid">
+            <div class="premium-panel">
+                <h3>Workflow Progress</h3>
+                <div class="progress-item">
+                    <div class="progress-top">
+                        <span>Create Invoice</span>
+                        <span>100%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill fill-100"></div></div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-top">
+                        <span>Add Client</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill fill-85"></div></div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-top">
+                        <span>Set Due Date</span>
+                        <span>92%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill fill-92"></div></div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-top">
+                        <span>Generate Link/PDF</span>
+                        <span>76%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill fill-76"></div></div>
+                </div>
+            </div>
+
+            <div class="premium-panel">
+                <h3>Recent Activity</h3>
+                <div class="activity-item">
+                    <strong>#INV-021</strong>
+                    <p>Invoice sent to Orion Studio</p>
+                </div>
+                <div class="activity-item">
+                    <strong>Client Added</strong>
+                    <p>Nova Creative registered successfully</p>
+                </div>
+                <div class="activity-item">
+                    <strong>PDF Exported</strong>
+                    <p>Monthly invoice report downloaded</p>
+                </div>
+                <div class="activity-item">
+                    <strong>Payment Link Created</strong>
+                    <p>Shared with Bright Peak Ventures</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-strip">
+            <div class="feature-card">
+                <img src="images/security.png" alt="Security">
+                <h4>Secure Access</h4>
+                <p>Protected finance workflows with secure authentication.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="images/calendar.png" alt="Calendar">
+                <h4>Due Date Logic</h4>
+                <p>Organize billing schedules with clear deadlines.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="images/file.png" alt="PDF">
+                <h4>Export Reports</h4>
+                <p>Download invoice summaries and client records instantly.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="images/link.png" alt="Link">
+                <h4>Link Generation</h4>
+                <p>Send payment access with clean shareable links.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="invoices" class="section">
+        <h2 class="section-title">Invoices</h2>
+
+        <div class="section-grid">
+            <div class="premium-panel">
+                <h3>Create Invoice</h3>
+
+                <label>Invoice Number</label>
+                <input type="text" placeholder="e.g. INV-025">
+
+                <label>Client Name</label>
+                <input type="text" placeholder="Enter client name">
+
+                <label>Service / Description</label>
+                <input type="text" placeholder="Enter invoice description">
+
+                <label>Amount</label>
+                <input type="number" placeholder="$">
+
+                <label>Due Date</label>
+                <input type="date">
+
+                <button class="main-btn block-btn">Save Invoice</button>
+            </div>
+
+            <div class="premium-panel">
+                <h3>Invoice Table</h3>
+
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Client</th>
+                            <th>Invoice</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                        <tr>
+                            <td>Orion Studio</td>
+                            <td>#INV-021</td>
+                            <td>Apr 25</td>
+                            <td><span class="status-pill pending">Pending</span></td>
+                            <td><button class="action-btn">Generate</button></td>
+                        </tr>
+                        <tr>
+                            <td>Nova Creative</td>
+                            <td>#INV-022</td>
+                            <td>Apr 27</td>
+                            <td><span class="status-pill paid">Paid</span></td>
+                            <td><button class="action-btn">View</button></td>
+                        </tr>
+                        <tr>
+                            <td>Bright Peak</td>
+                            <td>#INV-023</td>
+                            <td>May 01</td>
+                            <td><span class="status-pill due">Due Soon</span></td>
+                            <td><button class="action-btn">Send</button></td>
+                        </tr>
+                        <tr>
+                            <td>Axis Group</td>
+                            <td>#INV-024</td>
+                            <td>May 04</td>
+                            <td><span class="status-pill pending">Pending</span></td>
+                            <td><button class="action-btn">Export</button></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="clients" class="section">
+        <h2 class="section-title">Clients</h2>
+
+        <div class="section-grid">
+            <div class="premium-panel">
+                <h3>Add Client</h3>
+
+                <label>Client Name</label>
+                <input type="text" placeholder="Enter client name">
+
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter email">
+
+                <label>Company</label>
+                <input type="text" placeholder="Enter company">
+
+                <label>Contact Number</label>
+                <input type="text" placeholder="Enter contact number">
+
+                <button class="main-btn block-btn">Add Client</button>
+            </div>
+
+            <div class="premium-panel">
+                <h3>Client Directory</h3>
+
+                <div class="client-list">
+                    <div class="client-item">
+                        <img src="images/client.png" alt="Client">
+                        <div>
+                            <h4>Orion Studio</h4>
+                            <p>orion@studio.com</p>
+                        </div>
+                        <button class="ghost-action">View</button>
+                    </div>
+
+                    <div class="client-item">
+                        <img src="images/client.png" alt="Client">
+                        <div>
+                            <h4>Nova Creative</h4>
+                            <p>hello@nova.com</p>
+                        </div>
+                        <button class="ghost-action">View</button>
+                    </div>
+
+                    <div class="client-item">
+                        <img src="images/client.png" alt="Client">
+                        <div>
+                            <h4>Bright Peak Ventures</h4>
+                            <p>billing@brightpeak.com</p>
+                        </div>
+                        <button class="ghost-action">View</button>
+                    </div>
+
+                    <div class="client-item">
+                        <img src="images/client.png" alt="Client">
+                        <div>
+                            <h4>Axis Group</h4>
+                            <p>finance@axisgroup.com</p>
+                        </div>
+                        <button class="ghost-action">View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="pay" class="section">
+        <h2 class="section-title">Pay</h2>
+
+        <div class="section-grid">
+            <div class="premium-panel">
+                <h3>Generate Payment</h3>
+
+                <label>Invoice ID</label>
+                <input type="text" placeholder="e.g. INV-025">
+
+                <label>Client</label>
+                <input type="text" placeholder="Enter client name">
+
+                <label>Amount</label>
+                <input type="number" placeholder="$">
+
+                <label>Due Date</label>
+                <input type="date">
+
+                <div class="button-row">
+                    <button class="main-btn">Generate Link</button>
+                    <button class="secondary-btn">Export PDF</button>
+                </div>
+
+                <div class="pay-result-box">
+                    <h4>Generated Output</h4>
+                    <p><strong>Link:</strong> ledgerflow.com/pay/INV-025</p>
+                    <p><strong>PDF:</strong> invoice_INV-025.pdf</p>
+                </div>
+            </div>
+
+            <div class="premium-panel">
+                <h3>Payment Summary</h3>
+
+                <div class="summary-item">
+                    <span>Pending Total</span>
+                    <strong>$1,180</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Paid This Week</span>
+                    <strong>$820</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Overdue</span>
+                    <strong>$340</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Generated Links</span>
+                    <strong>18</strong>
+                </div>
+
+                <div class="mini-note">
+                    <img src="images/link.png" alt="Link">
+                    <p>Use payment links for faster client response and easier tracking.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

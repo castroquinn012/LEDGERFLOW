@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LedgerFlow - Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+<div class="login-wrapper">
+
+    <div class="login-left">
+        <div class="login-left-overlay">
+            <p class="mini-tag">HIGH SECURITY FINANCE PORTAL</p>
+            <img src="images/logo.png" class="login-logo" alt="LedgerFlow Logo">
+
+            <h1>Control every invoice, client, and payment in one secure workspace.</h1>
+
+            <p class="login-lead">
+                LedgerFlow helps you create invoices, assign clients, set due dates,
+                and generate payment links or PDFs with a clean, organized finance system.
+            </p>
+
+            <div class="login-feature-grid">
+                <div class="login-feature-card">
+                    <img src="images/security.png" alt="Security">
+                    <div>
+                        <h3>Protected Access</h3>
+                        <p>Bank-style login with 2FA support.</p>
+                    </div>
+                </div>
+
+                <div class="login-feature-card">
+                    <img src="images/calendar.png" alt="Calendar">
+                    <div>
+                        <h3>Due Date Tracking</h3>
+                        <p>Never miss invoice deadlines again.</p>
+                    </div>
+                </div>
+
+                <div class="login-feature-card">
+                    <img src="images/file.png" alt="File">
+                    <div>
+                        <h3>PDF Ready</h3>
+                        <p>Export finance records in one click.</p>
+                    </div>
+                </div>
+
+                <div class="login-feature-card">
+                    <img src="images/link.png" alt="Link">
+                    <div>
+                        <h3>Payment Links</h3>
+                        <p>Generate secure client payment access.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="login-right">
+        <div class="login-box">
+            <p class="login-tag">Minimalist Secure Login</p>
+            <h2>Welcome back</h2>
+            <p class="login-desc">
+                Access your dashboard to manage invoices, clients, and payment workflows.
+            </p>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password">
+
+            <label>2FA Code</label>
+            <div class="twofa-row">
+                <input type="text" placeholder="Enter authentication code">
+                <img src="images/lock.png" class="twofa-icon" alt="2FA">
+            </div>
+
+            <button class="login-btn" onclick="enterLedger()">Login</button>
+            <button class="register-btn">Register</button>
+
+            <div class="login-note">
+                <img src="images/security.png" alt="Security">
+                <span>Protected with encrypted session access</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
